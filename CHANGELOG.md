@@ -4,7 +4,29 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-08)
+## Unreleased (2026-12-30)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`f4329b2`](https://github.com/stdlib-js/stdlib/commit/f4329b29e4e4a7b91c07572ace4cd10043d929c8) - avoid breaking regional indicator pairs followed by extenders [(#17313)](https://github.com/stdlib-js/stdlib/pull/17313)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17312](https://github.com/stdlib-js/stdlib/issues/17312)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +34,7 @@
 
 <details>
 
+-   [`f4329b2`](https://github.com/stdlib-js/stdlib/commit/f4329b29e4e4a7b91c07572ace4cd10043d929c8) - **fix:** avoid breaking regional indicator pairs followed by extenders [(#17313)](https://github.com/stdlib-js/stdlib/pull/17313) _(by Aniket Rana, Mara Averick)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 
 </details>
@@ -24,8 +47,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Aniket Rana
+-   Mara Averick
 -   Philipp Burckhardt
 
 </section>
